@@ -42,6 +42,11 @@ const YTC1 = () => {
                             a la ciudad, se obsesionan con la idea de grafitearlos. Mientras preparan la misión, breves historias de graffiti revelan los contrastes
                             sociales de Lima y las distintas formas de vivir esta subcultura.
                         </h4>
+                        <h4 className="fade text-zinc contents 2xl:hidden">
+                            Cuatro grafiteros adolescentes recorren la ciudad de Lima entre trabajos informales y salidas nocturnas. Cuando llegan nuevos trenes
+                            a la ciudad, se obsesionan con la idea de grafitearlos. Mientras preparan la misión, breves historias de graffiti revelan los contrastes
+                            sociales de Lima y las distintas formas de vivir esta subcultura.
+                        </h4>
                     </div>
                     <div className="self-center lg:self-start w-32 border-2 border-solid border-white text-center rounded-3xl hover:border-yellow text-white hover:text-yellow">
                     <Link to="/ReproductorDocumental">
