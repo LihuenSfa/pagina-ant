@@ -42,7 +42,7 @@ const YTC1 = () => {
                             a la ciudad, se obsesionan con la idea de grafitearlos. Mientras preparan la misión, breves historias de graffiti revelan los contrastes
                             sociales de Lima y las distintas formas de vivir esta subcultura.
                         </h4>
-                        <h4 className="fade text-zinc contents 2xl:hidden">
+                        <h4 className="fade text-white contents 2xl:hidden">
                             Cuatro grafiteros adolescentes recorren la ciudad de Lima entre trabajos informales y salidas nocturnas. Cuando llegan nuevos trenes
                             a la ciudad, se obsesionan con la idea de grafitearlos. Mientras preparan la misión, breves historias de graffiti revelan los contrastes
                             sociales de Lima y las distintas formas de vivir esta subcultura.
