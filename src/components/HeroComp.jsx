@@ -37,8 +37,8 @@ const HeroComp = () => {
                     </h1>
                     <div className="flex flex-col items-center sm:items-start gap-4 font-helvetica 2xl:text-7xl xl:text-6xl lg:text-5xl text-2xl text-white">
                         <button onMouseEnter={() => handleHover("heroVid3")} className="flex flex-col sm:flex-row sm:gap-2 transition hover:text-gray" >
-                            Graffiti Tapes - Lima  
-                            <p className='text-sm'>2025</p>
+                            Chico bueno, mundo malo  
+                            <p className='text-sm'>2027</p>
                         </button>
                         
                         <button onMouseEnter={() => handleHover("heroVid2")} className="flex flex-col sm:flex-row sm:gap-2 transition hover:text-gray" >

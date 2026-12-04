@@ -11,10 +11,10 @@ const HeroDocumental = () => {
       <div>
         <div className="font-helvetica text-center md:text-start">
           <h4 className="text-lg font-bold">
-            Graffiti Tapes - Lima
+            Chico bueno, mundo malo.
           </h4>
           <h4 className="text-md">
-            Año de producción: 2025
+            Año de producción: 2027
           </h4>
         </div>
       </div>
